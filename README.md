@@ -21,7 +21,6 @@ My setup lives in code, so I can rebuild most of it the same way.
 - [nix](https://github.com/Furyfree/nix): sets up my machines
 - homelab: Proxmox, Kubernetes and the apps I'm moving to self-hosting, so I own my data (public soon)
 - [ai-workflow](https://github.com/Furyfree/ai-workflow): configures my AI coding agents
-- [noctalia-key-promoter](https://github.com/Furyfree/noctalia-key-promoter): shows the Hyprland shortcut when I use the mouse
 
 ### How I work
 
@@ -31,8 +30,9 @@ I write less code by hand these days.
 ### Languages
 
 - Know best: Python
-- Own projects: Nix, TypeScript, Go, C#, Shell, Lua
-- Infrastructure: HCL (Terraform/OpenTofu), Jinja, Go templates
+- Use daily: Nix and Shell
+- Have dabbled in: Go, TypeScript, C#, Lua
+- Infrastructure: Terraform/OpenTofu (HCL) and Jinja
 - Courses: C, Java, Scala, F#
 - Next: Rust
 
